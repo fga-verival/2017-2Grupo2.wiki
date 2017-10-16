@@ -220,7 +220,7 @@
 
 <p align = "justify"> Este processo se inicia com a escolha da ferramenta de aplicação de testes de aceitação automatizados pelo PO (<i>Product Owner</i>) em conjunto com o SM (<i>Scrum Master</i>), dessa forma, com a ferramenta definida deve-se configurar o ambiente de toda equipe para que os testes possam ser efetuados e executados por quem se interessar.</p>
 
-<p align = "justify"> Após a instalação das ferramentas, aguarda-se o início da <i>Sprint</i>, onde seu início é ativado através do envio de um sinal advindo do Processo de Desenvolvimento de GPP/MDS encontrado no [Tópico 5](#5-processo-de-desenvolvimento-do-projeto-receituário-médico). Ao iniciar a <i>Sprint</i> deve-se identificar se ela se trata de uma <i>Sprint</i> de estabilização ou comum, esta requer que os requisitos alvos sejam identificados para realizar a criação do plano de testes da <i>Sprint</i>, aquela requer que as funcionalidades alvos advindas da integração de requisitos implementados sejam identificadas paro o mesmo fim da Sprint comum.</p>
+<p align = "justify"> Após a instalação das ferramentas, aguarda-se o início da <i>Sprint</i>, onde seu início é ativado através do envio de um sinal advindo do Processo de Desenvolvimento de GPP/MDS encontrado no <a href="#5-processo-de-desenvolvimento-do-projeto-receituário-médico">Tópico 5</a>. Ao iniciar a <i>Sprint</i> deve-se identificar se ela se trata de uma <i>Sprint</i> de estabilização ou comum, esta requer que os requisitos alvos sejam identificados para realizar a criação do plano de testes da <i>Sprint</i>, aquela requer que as funcionalidades alvos advindas da integração de requisitos implementados sejam identificadas paro o mesmo fim da Sprint comum.</p>
 
 <p align = "justify"> Deve-se realizar uma análise estática do Plano de Teste da Sprint, onde, nesse processo, foi modelada a aplicação da revisão por pares paralelamente a criação do Plano para esse fim. O Plano de Teste da Sprint estando criado, o time ágil deve realizar os testes de Aceitação com base no Plano, submetendo posteriormente, os testes para a análise do PO e do SM, de modo que irão definir se estão satisfatórios ou não, encerrando o processo de aplicação desses testes ou retornando pra a aplicação deles novamente, caso não estejam de acordo com o solicitado.</p>
 
@@ -231,6 +231,8 @@
 ![Processo_Receituario](https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo2/Images/realizartecnicaestaticadeverificaçaonoplano.png)
 
 <p align = "justify"> Para aplicar a revisão por pares, primeiramente, define-se o examinador que irá acompanhar a criação do Plano de Teste, de modo que este deve criar um CheckList com os critérios objetivos de Revisão para o Plano. Após esta preparação, deve-se aplicar a revisão por pares simultaneamente ao desenvolvimento do Plano, de modo que no caso de defeitos serem encontrados, deve-se corrigi-los e gerar o relatório de Defeitos encontrados e corrigidos. Caso a verificação seja satisfatória, a verificação está encerrada, caso contrário deve-se realizá-la novamente. Vale ressaltar que no contexto ágil, pouquíssimos casos requerem que a revisão seja refeita, de modo que tempo e dinheiro seja economizado.</p>
+
+<p align = "justify"> Após a revisão ter sido satisfatória, deve-se disponibilizar os resultados para que os stakeholders possam ter acesso caso estejam interessados.</p>
 
 #### 6.3. Sub-Processo de Realizar Teste de Aceitação
 
