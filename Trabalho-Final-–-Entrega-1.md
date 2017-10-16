@@ -192,7 +192,7 @@
 <p align = "justify"> Durante essa segunda fase do projeto serão realizadas as atividades propostas neste trabalho. A realização dessas atividades será  de acordo com o seguinte processo:</p>
 
 
-![Processo_Receituario](https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo2/Images/processo_receituario.jpg)
+![Processo_Receituario](https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo2/Images/GPP_Ágil_Process.png)
 
 <p align = "justify"> O processo é baseado na abordagem tradicional do <i>Scrum</i>, com a adição de algumas atividades relacionadas a transição de metodologia necessária nas disciplinas de GPP e MDS. </p>
 
