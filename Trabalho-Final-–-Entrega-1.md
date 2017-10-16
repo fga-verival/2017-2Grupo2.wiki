@@ -24,6 +24,12 @@
 
 [6. Processo de Verificação e Validação](#6-processo-de-verificação-e-validação)
 
+&nbsp;&nbsp;[6.1. Processo de Aplicação de Teste de Aceitação](#61-processo-de-aplica%C3%A7%C3%A3o-de-teste-de-aceita%C3%A7%C3%A3o) 
+
+&nbsp;&nbsp;[6.2. Sub-Processo de Realizar Técnica Estática de Verificação do Plano](#62-sub-processo-de-realizar-t%C3%A9cnica-est%C3%A1tica-de-verifica%C3%A7%C3%A3o-do-plano) 
+
+&nbsp;&nbsp;[6.3. Sub-Processo de Realizar Teste de Aceitação](#63-sub-processo-de-realizar-teste-de-aceita%C3%A7%C3%A3o) 
+
 [7. Plano de Testes](#7-plano-de-testes)
 
 [8. Referências Bibliográficas](#8-referências-bibliográficas)
@@ -137,7 +143,6 @@
 
 #### 3.4 Revisão em pares
 
-
 <p align = "Justify">Qualidade de Software é um processo sistemático que focaliza todas as etapas e artefatos produzidos com o objetivo de garantir a conformidade de processos e produtos, prevenindo e eliminando defeitos. Nesse processo de alcançar a garantia de qualidade são utilizadas atividades de verificação e validação com o intuito de encontrar erros em todas as fases do processo de desenvolvimento de um sistema.</p>
 
 <p align = "Justify">Essas atividades são muito importantes, pois servem para mitigar o mais rápido possível que os erros se propaguem para as fases posteriores do processo.</p>
@@ -191,7 +196,6 @@
 
 <p align = "justify"> Durante essa segunda fase do projeto serão realizadas as atividades propostas neste trabalho. A realização dessas atividades será  de acordo com o seguinte processo:</p>
 
-
 ![Processo_Receituario](https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo2/Images/GPP_Ágil_Process.png)
 
 <p align = "justify"> O processo é baseado na abordagem tradicional do <i>Scrum</i>, com a adição de algumas atividades relacionadas a transição de metodologia necessária nas disciplinas de GPP e MDS. </p>
@@ -208,8 +212,19 @@
 
 <p align = "justify"> No fim de cada sprint são realizadas a restropectiva e a revisão da sprint. Caso exista mais histórias para serem implementadas no backlog, inicia-se este processo novamente. Caso não existam, o projeto é finalizado.</p>
 
-
 ### 6. Processo de Verificação e Validação
+
+#### 6.1. Processo de Aplicação de Teste de Aceitação
+
+![Processo_Receituario](https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo2/Images/aplicacaodetestedeaceitacao.png)
+
+#### 6.2. Sub-Processo de Realizar Técnica Estática de Verificação do Plano
+
+![Processo_Receituario](https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo2/Images/realizartecnicaestaticadeverificaçaonoplano.png)
+
+#### 6.3. Sub-Processo de Realizar Teste de Aceitação
+
+![Processo_Receituario](https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo2/Images/realizartestesdeaceitacao.png)
 
 ### 7. Plano de Testes
 
