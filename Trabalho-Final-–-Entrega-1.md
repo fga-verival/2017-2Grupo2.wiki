@@ -238,6 +238,10 @@
 
 ![Processo_Receituario](https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo2/Images/realizartestesdeaceitacao.png)
 
+<p align = "justify"> Primeiramente, verifica-se se algum requisito alvo do plano de teste da <i>Sprint</i> está apto a receber a implementação dos testes planejados. Caso não haja algum requisito testável, deve-se aguardar até que algum deles esteja pronto para receber a aplicação do teste de aceitação.</p>
+
+<p align = "justify"> Com o requisito testável, deve-se implementar o teste de aceitação e executá-lo, de modo que é necessário verificar se retornou o valor esperado ou não. Caso não tenha "passado" deve-se corrigir os erros no teste ou na funcionalidade e aplicá-lo novamente, caso tenha recebido o resultado esperado, verifica-se se ainda possuem requisitos alvos a serem testados nessa Sprint, nos quais, se existirem, devem ser testados, se não existirem, o Sub-processo será encerrado, dando continuidade ao maior.</p>
+
 ### 7. Plano de Testes
 
 * **UC01-Manter profisional de saúde**
