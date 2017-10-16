@@ -230,6 +230,8 @@
 
 ![Processo_Receituario](https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo2/Images/realizartecnicaestaticadeverificaçaonoplano.png)
 
+<p align = "justify"> Para aplicar a revisão por pares, primeiramente, define-se o examinador que irá acompanhar a criação do Plano de Teste, de modo que este deve criar um CheckList com os critérios objetivos de Revisão para o Plano. Após esta preparação, deve-se aplicar a revisão por pares simultaneamente ao desenvolvimento do Plano, de modo que no caso de defeitos serem encontrados, deve-se corrigi-los e gerar o relatório de Defeitos encontrados e corrigidos. Caso a verificação seja satisfatória, a verificação está encerrada, caso contrário deve-se realizá-la novamente. Vale ressaltar que no contexto ágil, pouquíssimos casos requerem que a revisão seja refeita, de modo que tempo e dinheiro seja economizado.</p>
+
 #### 6.3. Sub-Processo de Realizar Teste de Aceitação
 
 ![Processo_Receituario](https://raw.githubusercontent.com/wiki/fga-verival/2017-2Grupo2/Images/realizartestesdeaceitacao.png)
