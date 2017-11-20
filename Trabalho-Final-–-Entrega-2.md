@@ -101,7 +101,7 @@ git shortlog --all --grep='acceptance' --grep='acceptance test' -i
 <p align = "justify"> A tabela abaixo mostra os resultados da pesquisa. Apesar dessa medida estar longe de ser uma medida ideal, é um alerta para a falta de entendimento das equipes para com este tipo de teste. </p>
 
 | Projeto Avaliado | Link do repositório | Total de Commits | Commits relacionados a testes de aceitação | Porcentagem dos commits relacionados a testes de aceitação |
-|:--:|:---:|:--:|:---:|:--:|:---:|:---:|
+|:--:|:---:|:--:|:---:|:--:|
 | Wikilegis | https://github.com/fga-gpp-mds/2016.2-WikiLegis | 758 | 0 | 0% |
 | Missão Nascente | https://github.com/fga-gpp-mds/2016.2-MissaoNascente | 491 | 8 | 1.6% |
 | SME UnB | https://github.com/fga-gpp-mds/2016.2-SME_UnB | 406 | 12 | 2.95% |
