@@ -24,8 +24,7 @@
 
 &nbsp;&nbsp;[6.1 Processo de Verificação e Validação](#61-processo-de-verificação-e-validação)
 
-&nbsp;&nbsp;&nbsp;&nbsp;[6.1.1 Processo de Aplicação de Teste de Aceitação](#611-processo-de-aplicação-de-teste-de-
-aceitação)
+&nbsp;&nbsp;&nbsp;&nbsp;[6.1.1 Processo de Aplicação de Teste de Aceitação](#611-processo-de-aplica%C3%A7%C3%A3o-de-teste-de-aceita%C3%A7%C3%A3o)
 
 &nbsp;&nbsp;&nbsp;&nbsp;[6.1.2 Sub-Processo de Realizar Técnica Estática de Verificação do Plano](#612-sub-processo-de-realizar-técnica-estática-de-verificação-do-plano)
 
